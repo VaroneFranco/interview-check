@@ -6,7 +6,7 @@ import { query } from "../lib/db";
 let inMemoryAudit: string[] = [];
 
 export async function insertLog(message: string) {
-  if (!inMemoryAudit.find(msg => msg == message) inMemoryAudit.push(message);
+  if (!inMemoryAudit.find(msg => msg == message)) inMemoryAudit.push(message);
 
   console.log("Logs inserted so far: ", inMemoryAudit);
   await query(`INSERT INTO logs(message) VALUES ('${message}')`);
